@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task Planning and Reasoning - Hierarchical Taxonomy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: white;
+            margin: 0;
+            padding: 20px;
+            overflow-x: auto;
+            overflow-y: auto;
+        }
+        
+        .container {
+            width: 1200px;
+            height: 1000px;
+            position: relative;
+        }
+        
+        svg {
+            width: 100%;
+            height: 100%;
+        }
+        
+        .box {
+            fill: white;
+            stroke: black;
+            stroke-width: 1.5;
+        }
+        
+        .main-box {
+            fill: white;
+            stroke: black;
+            stroke-width: 2;
+        }
+        
+        .text {
+            font-family: Arial, sans-serif;
+            text-anchor: middle;
+            fill: black;
+        }
+        
+        .main-title {
+            font-weight: bold;
+            font-size: 12px;
+        }
+        
+        .branch-title {
+            font-weight: bold;
+            font-size: 11px;
+        }
+        
+        .sub-text {
+            font-size: 10px;
+            text-anchor: middle;
+            fill: #333;
+        }
+        
+        .line {
+            stroke: black;
+            stroke-width: 1.5;
+            fill: none;
+        }
+        
+        @media print {
+            body {
+                background: white;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <svg viewBox="0 0 1200 1000" xmlns="http://www.w3.org/2000/svg">
+            
+            <!-- Main Node (Left) -->
+            <rect class="main-box" x="20" y="450" width="200" height="80" rx="5" />
+            <text class="text main-title" x="120" y="480">Task Planning and Reasoning</text>
+            <text class="text sub-text" x="120" y="500">LLM-based Service Robotics</text>
+            
+            <!-- Main connection lines to 4 branches -->
+            <path class="line" d="M 220 490 L 350 140" />
+            <path class="line" d="M 220 490 L 350 380" />
+            <path class="line" d="M 220 490 L 350 620" />
+            <path class="line" d="M 220 490 L 350 860" />
+            
+            <!-- Branch 1: Goal Understanding & Task Decomposition -->
+            <rect class="box" x="350" y="100" width="280" height="60" rx="3" />
+            <text class="text branch-title" x="490" y="125">Goal Understanding &</text>
+            <text class="text branch-title" x="490" y="140">Task Decomposition</text>
+            
+            <!-- Sub-branches for Branch 1 -->
+            <path class="line" d="M 630 130 L 750 80" />
+            <rect class="box" x="750" y="60" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="85">Prompt Engineering</text>
+            
+            <path class="line" d="M 630 130 L 750 130" />
+            <rect class="box" x="750" y="110" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="135">Exception Handling</text>
+            
+            <path class="line" d="M 630 130 L 750 180" />
+            <rect class="box" x="750" y="160" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="185">Strategy Selection</text>
+            
+            <path class="line" d="M 630 130 L 750 230" />
+            <rect class="box" x="750" y="210" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="235">Adaptive Planning</text>
+            
+            <!-- Branch 2: Bridging Language to Actions -->
+            <rect class="box" x="350" y="340" width="280" height="60" rx="3" />
+            <text class="text branch-title" x="490" y="365">Bridging Language to</text>
+            <text class="text branch-title" x="490" y="380">Executable Actions</text>
+            
+            <!-- Sub-branches for Branch 2 -->
+            <path class="line" d="M 630 370 L 750 310" />
+            <rect class="box" x="750" y="290" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="315">Motion Decomposition</text>
+            
+            <path class="line" d="M 630 370 L 750 360" />
+            <rect class="box" x="750" y="340" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="365">Classical Planning</text>
+            
+            <path class="line" d="M 630 370 L 750 410" />
+            <rect class="box" x="750" y="390" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="415">Knowledge Graphs</text>
+            
+            <path class="line" d="M 630 370 L 750 460" />
+            <rect class="box" x="750" y="440" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="465">API Control</text>
+            
+            <!-- Branch 3: Adaptive Planning & Feedback -->
+            <rect class="box" x="350" y="580" width="280" height="60" rx="3" />
+            <text class="text branch-title" x="490" y="605">Adaptive Planning &</text>
+            <text class="text branch-title" x="490" y="620">Real-time Feedback</text>
+            
+            <!-- Sub-branches for Branch 3 -->
+            <path class="line" d="M 630 610 L 750 530" />
+            <rect class="box" x="750" y="510" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="535">Closed-Loop VL</text>
+            
+            <path class="line" d="M 630 610 L 750 580" />
+            <rect class="box" x="750" y="560" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="585">Multi-Agent</text>
+            
+            <path class="line" d="M 630 610 L 750 630" />
+            <rect class="box" x="750" y="610" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="635">RL Integration</text>
+            
+            <path class="line" d="M 630 610 L 750 680" />
+            <rect class="box" x="750" y="660" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="685">Sensor Grounding</text>
+            
+            <path class="line" d="M 630 610 L 750 730" />
+            <rect class="box" x="750" y="710" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="735">Experience-Based</text>
+            
+            <!-- Branch 4: Error Mitigation -->
+            <rect class="box" x="350" y="820" width="280" height="60" rx="3" />
+            <text class="text branch-title" x="490" y="845">Error Mitigation &</text>
+            <text class="text branch-title" x="490" y="860">Hallucination Control</text>
+            
+            <!-- Sub-branches for Branch 4 -->
+            <path class="line" d="M 630 850 L 750 790" />
+            <rect class="box" x="750" y="770" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="795">Plan Validation</text>
+            
+            <path class="line" d="M 630 850 L 750 840" />
+            <rect class="box" x="750" y="820" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="845">Heuristic Generation</text>
+            
+            <path class="line" d="M 630 850 L 750 890" />
+            <rect class="box" x="750" y="870" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="895">Knowledge Grounding</text>
+            
+            <path class="line" d="M 630 850 L 750 940" />
+            <rect class="box" x="750" y="920" width="160" height="40" rx="2" />
+            <text class="text sub-text" x="830" y="945">Dual-Agent Validation</text>
+            
+        </svg>
+    </div>
+</body>
+</html>
